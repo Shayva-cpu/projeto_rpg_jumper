@@ -6,6 +6,7 @@
 // ==========================================
 // REGRA: Este arquivo só tem HTML e chamadas de funções.
 // Toda lógica e SQL vivem no functions.php.
+// HELL YEAHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH
 
 require_once 'config.php';
 require_once 'functions.php';
@@ -288,7 +289,7 @@ $nick_logado = $_SESSION['usuario_nick'] ?? '';
 
         /* ── CARD DO HERÓI ── */
         .card {
-            background: #16213e;
+            background: #400162;
             border: 1px solid #1e2a4a;
             border-radius: 10px;
             overflow: hidden;
@@ -319,7 +320,7 @@ $nick_logado = $_SESSION['usuario_nick'] ?? '';
         .card-nome {
             font-size: 17px;
             font-weight: bold;
-            color: #f0c060;
+            color: #8a0707;
             margin-bottom: 4px;
             white-space: nowrap;
             overflow: hidden;
