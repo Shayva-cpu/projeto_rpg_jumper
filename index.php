@@ -329,7 +329,7 @@ $nick_logado = $_SESSION['usuario_nick'] ?? '';
 
         .card-info {
             font-size: 13px;
-            color: #6a8aaa;
+            color: #8a0707;
             margin-bottom: 8px;
         }
 
